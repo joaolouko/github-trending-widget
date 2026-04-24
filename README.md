@@ -4,6 +4,20 @@ A lightweight desktop widget built with Python and Tkinter that displays the top
 
 ---
 
+## 🖼️ Preview
+
+### 📌 Expanded Mode (Full View)
+
+<img width="697" height="496" alt="image" src="https://github.com/user-attachments/assets/5b1ce8f7-76b1-4cfb-997c-90a1b89c683e" />
+
+---
+
+### 📉 Compact Mode (Minimal View)
+
+<img width="773" height="469" alt="image" src="https://github.com/user-attachments/assets/ee90a582-4086-41ff-989d-440bf20a223d" />
+
+---
+
 ## 🚀 Features
 
 - 📊 Displays top 3 trending GitHub repositories
@@ -15,14 +29,6 @@ A lightweight desktop widget built with Python and Tkinter that displays the top
 - 🔗 Clickable repository links
 - ⭐ Star count display
 - 🎨 Minimal dark-themed UI
-
----
-
-## 🖥️ Preview
-
-- Expanded mode: shows full cards with repository details
-- Compact mode: single-line layout for minimal screen usage
-- Floating widget positioned anywhere on your screen
 
 ---
 
@@ -80,16 +86,23 @@ The results are refreshed automatically every 30 seconds.
 
 ### 📌 Expanded Mode
 
+<img width="1919" height="1020" alt="image" src="https://github.com/user-attachments/assets/a8e091c2-8f85-43ab-a437-0f9abf684b14" />
+
 * Shows repository name
 * Star count ⭐
 * Clickable link 🔗
 * Card-based layout
 
+---
+
 ### 📉 Compact Mode
+
+<img width="1917" height="1011" alt="image" src="https://github.com/user-attachments/assets/b4ef4217-a41a-420f-a384-edb9ff540be6" />
 
 * Single-line layout
 * Optimized for minimal screen space
 * Smaller font size
+* Faster visual scanning
 
 ---
 
@@ -122,6 +135,18 @@ days_back = 7     # Trending time window
 
 ---
 
+## 📁 Assets Folder Structure
+
+To make the preview work properly, add screenshots like this:
+
+```
+assets/
+ ├── expanded.png
+ ├── compact.png
+```
+
+---
+
 ## 📌 Possible Improvements
 
 * Add language filters (Python, JavaScript, etc.)
@@ -142,4 +167,3 @@ This project is open-source and available under the MIT License.
 ## 👨‍💻 Author
 
 Built with Python + Tkinter for learning and experimentation with UI design and GitHub API integration.
-
